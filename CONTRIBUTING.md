@@ -1,38 +1,63 @@
-# Contribution à ce projet
+# Contribuer au projet Dalton
 
-Merci pour votre intérêt dans ce projet. Veuillez lire attentivement ce document avant de considérer toute contribution.
+Merci pour votre intérêt pour le projet Dalton. Les contributions, les avis et les retours d’expérience de la communauté participent à l’amélioration progressive des contenus publiés.
 
-## Portée des contributions
+## Périmètre des contributions
 
-Les contributions, retours d’expériences et avis sont les bienvenues sur le projet, en particulier :
-* Pour les thèmes publiés, identifiez-vous des mesures supplémentaires ?
-* L’organisation des mesures au sein des verticales vous semble-t-elle juste ? (« Est-ce que les Daltons sont dans l’ordre »)
-* Les mesures sont-elles compréhensibles, pouvez-vous les mettre en oeuvre ?
-* Si vous n’utilisez pas encore Dalton, quels usages envisagez-vous ?
-* Si vous l’utilisez déjà, quels usages en faites-vous et avec quel succès ?
+Les contributions peuvent notamment porter sur :
+
+- L’ajout de mesures au sein des thématiques publiées.
+- La correction, la clarification ou l’enrichissement des mesures existantes.
+- L’organisation des mesures au sein des verticales et des paliers (« Est-ce que les Daltons sont dans l’ordre ? »).
+- L’amélioration des conseils de mise en œuvre, des justifications et des exemples de cas d’usage.
+- La correction ou l’amélioration de la documentation du projet.
+- L’amélioration de la sécurité des scripts et outils éventuellement mis à disposition dans le dépôt.
+
+Les avis et les retours d’expérience sont également les bienvenus, notamment sur les points suivants :
+
+- L’organisation des mesures au sein des verticales vous semble-t-elle pertinente ? (« Est-ce que les Daltons sont dans l’ordre ? »)
+- Les mesures sont-elles compréhensibles et pouvez-vous les mettre en œuvre ?
+- Si vous n’utilisez pas encore Dalton, quels usages envisagez-vous ?
+- Si vous utilisez déjà Dalton, quels usages en faites-vous et avec quels résultats ?
+
+## Modalités de contribution
+
+Les propositions de modification doivent être soumises au moyen d’une *pull request* sur GitHub.
+
+1. Créez une copie du dépôt (*fork*), puis une branche dédiée à votre contribution.
+2. Apportez vos modifications en vous appuyant sur la dernière version publiée.
+3. Soumettez une *pull request* en décrivant les modifications proposées et leur justification.
+
+### Format des contributions
+
+Afin de faciliter la relecture et le suivi des modifications, seules les contributions portant sur des fichiers au format texte sont acceptées (notamment CSV et Markdown).
+
+Les propositions de modification des mesures Dalton doivent porter sur le fichier CSV consolidé disponible dans le dossier [`Matrix/`](Matrix/). Les contributions portant directement sur les fichiers Excel (`.xlsx`) ne sont pas prises en compte.
+
+Pour faciliter l’analyse d’une contribution portant sur les mesures, il est recommandé de :
+
+- Préciser la thématique et l’identifiant des mesures concernées, lorsqu’ils existent.
+- Expliquer la nature des modifications proposées et leur intérêt pour la sécurité des systèmes d’information.
+- Respecter la structure des données décrite dans le fichier [`README.md`](README.md).
+- Justifier le positionnement proposé lorsqu’une mesure est ajoutée ou déplacée au sein d’une verticale ou d’un palier.
+- Fournir, lorsque cela est pertinent, des références techniques ou des retours d’expérience à l’appui de la proposition.
+
+## Traitement des contributions
+
+Chaque contribution fait l’objet d’une analyse par l’équipe projet. Des précisions ou des modifications peuvent être demandées au contributeur avant son éventuelle intégration.
+
+L’équipe projet reste responsable de la validation des contributions et de la cohérence des contenus publiés, notamment de l’organisation des mesures au sein des verticales et des paliers.
+
+Les contributeurs externes dont les propositions ont été acceptées peuvent être mentionnés dans le fichier [`AUTHORS.md`](AUTHORS.md).
+
+Aucun engagement n’est pris concernant les délais de traitement ou l’intégration des contributions.
 
 ## Politique de support
 
-Merci de comprendre et de respecter la portée limitée des contributions et du suppport de ce projet. En particulier, il n’y a aucune engagement concernant les délais de traitement.
+Le support apporté par l’équipe projet se limite aux échanges nécessaires à l’analyse et au traitement des contributions.
 
-### Portée limitée du support
+Aucun support utilisateur n’est proposé pour l’utilisation de Dalton, la mise en œuvre de ses mesures ou l’installation et la configuration des outils éventuellement mis à disposition dans le dépôt.
 
-* Le support est fourni exclusivement aux contributeurs travaillant sur des améliorations liées à la doctrine technique ou la sécurité du code.
-* Les mainteneurs du projet ne fourniront de l’aide que pour des problèmes directement liés aux contributions de maintien en conditions de sécurité.
+## Signalement des vulnérabilités
 
-### Aucun support utilisateur
-
-* Nous ne proposons pas de support pour utiliser ou configurer le projet.
-* Les questions, demandes de fonctionnalités ou problèmes non liés aux contributions de maintien en conditions de sécurité ou à la doctrine technique ne seront pas traités.
-
-## Comment Contribuer
-
-1. Assurez-vous que votre contribution est strictement liée au maintien en conditions de sécurité ou à l’amélioration de la doctrine technique.
-2. Clonez le dépôt et créez une nouvelle branche pour votre travail.
-3. Soumettez une _pull request_ avec une description claire de vos améliorations liées à la sécurité ou à la doctrine.
-
-Seuls les contributions sur les fichiers versionables sont acceptées (CSV, Mermaid, MD, BAS), les contributions sur les fichiers .xlsx, .excalidraw et .svg ne seront pas prises en compte.
-
-## Vulnérabilités
-
-Si vous découvrez une vulnérabilité dans ce projet, veuillez la signaler selon la politique de sécurité décrite dans le fichier `SECURITY.md`.
+Les vulnérabilités affectant le projet, ainsi que les erreurs dans les mesures Dalton susceptibles d’introduire un risque de sécurité significatif, doivent être signalées conformément à la politique décrite dans le fichier [`SECURITY.md`](SECURITY.md).
